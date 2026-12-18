@@ -1,0 +1,6 @@
+{
+  "function": "add",
+  "bucket_name": "sentinel-products-ca-mirror",
+  "s3_folder_today": "Sentinel-2/S2MSI2A/2026/11/02/",
+  "s3_folder_yesterday": "Sentinel-2/S2MSI2A/2026/11/01/"
+}
